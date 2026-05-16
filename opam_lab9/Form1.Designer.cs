@@ -28,51 +28,52 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.radioButton1 = new System.Windows.Forms.RadioButton();
-            this.radioButton2 = new System.Windows.Forms.RadioButton();
-            this.radioButton3 = new System.Windows.Forms.RadioButton();
+            this.radioButtonSquare = new System.Windows.Forms.RadioButton();
+            this.radioButtonRectangle = new System.Windows.Forms.RadioButton();
+            this.radioButtonCircle = new System.Windows.Forms.RadioButton();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.checkBox1 = new System.Windows.Forms.CheckBox();
-            this.button1 = new System.Windows.Forms.Button();
+            this.checkBoxFile = new System.Windows.Forms.CheckBox();
+            this.buttonCalculate = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
-            // radioButton1
+            // radioButtonSquare
             // 
-            this.radioButton1.AutoSize = true;
-            this.radioButton1.Location = new System.Drawing.Point(211, 30);
-            this.radioButton1.Name = "radioButton1";
-            this.radioButton1.Size = new System.Drawing.Size(83, 20);
-            this.radioButton1.TabIndex = 0;
-            this.radioButton1.TabStop = true;
-            this.radioButton1.Text = "Квадрат";
-            this.radioButton1.UseVisualStyleBackColor = true;
+            this.radioButtonSquare.AutoSize = true;
+            this.radioButtonSquare.Location = new System.Drawing.Point(211, 30);
+            this.radioButtonSquare.Name = "radioButtonSquare";
+            this.radioButtonSquare.Size = new System.Drawing.Size(83, 20);
+            this.radioButtonSquare.TabIndex = 0;
+            this.radioButtonSquare.TabStop = true;
+            this.radioButtonSquare.Text = "Квадрат";
+            this.radioButtonSquare.UseVisualStyleBackColor = true;
+            this.radioButtonSquare.CheckedChanged += new System.EventHandler(this.radioButtonSquare_CheckedChanged);
             // 
-            // radioButton2
+            // radioButtonRectangle
             // 
-            this.radioButton2.AutoSize = true;
-            this.radioButton2.Location = new System.Drawing.Point(211, 68);
-            this.radioButton2.Name = "radioButton2";
-            this.radioButton2.Size = new System.Drawing.Size(115, 20);
-            this.radioButton2.TabIndex = 1;
-            this.radioButton2.TabStop = true;
-            this.radioButton2.Text = "Прямокутник";
-            this.radioButton2.UseVisualStyleBackColor = true;
+            this.radioButtonRectangle.AutoSize = true;
+            this.radioButtonRectangle.Location = new System.Drawing.Point(211, 68);
+            this.radioButtonRectangle.Name = "radioButtonRectangle";
+            this.radioButtonRectangle.Size = new System.Drawing.Size(115, 20);
+            this.radioButtonRectangle.TabIndex = 1;
+            this.radioButtonRectangle.TabStop = true;
+            this.radioButtonRectangle.Text = "Прямокутник";
+            this.radioButtonRectangle.UseVisualStyleBackColor = true;
+            this.radioButtonRectangle.CheckedChanged += new System.EventHandler(this.radioButtonRectangle_CheckedChanged);
             // 
-            // radioButton3
+            // radioButtonCircle
             // 
-            this.radioButton3.AutoSize = true;
-            this.radioButton3.Location = new System.Drawing.Point(211, 106);
-            this.radioButton3.Name = "radioButton3";
-            this.radioButton3.Size = new System.Drawing.Size(60, 20);
-            this.radioButton3.TabIndex = 2;
-            this.radioButton3.TabStop = true;
-            this.radioButton3.Text = "Коло";
-            this.radioButton3.UseVisualStyleBackColor = true;
+            this.radioButtonCircle.AutoSize = true;
+            this.radioButtonCircle.Location = new System.Drawing.Point(211, 106);
+            this.radioButtonCircle.Name = "radioButtonCircle";
+            this.radioButtonCircle.Size = new System.Drawing.Size(60, 20);
+            this.radioButtonCircle.TabIndex = 2;
+            this.radioButtonCircle.TabStop = true;
+            this.radioButtonCircle.Text = "Коло";
+            this.radioButtonCircle.UseVisualStyleBackColor = true;
+            this.radioButtonCircle.CheckedChanged += new System.EventHandler(this.radioButtonCircle_CheckedChanged);
             // 
             // label1
             // 
@@ -82,25 +83,15 @@
             this.label1.Size = new System.Drawing.Size(116, 16);
             this.label1.TabIndex = 3;
             this.label1.Text = "Сторона / Радіус";
-            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // label2
             // 
             this.label2.AutoSize = true;
             this.label2.Location = new System.Drawing.Point(250, 208);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(58, 16);
+            this.label2.Size = new System.Drawing.Size(54, 16);
             this.label2.TabIndex = 4;
-            this.label2.Text = "Ширина";
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(250, 243);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(54, 16);
-            this.label3.TabIndex = 5;
-            this.label3.Text = "Висота";
+            this.label2.Text = "Висота";
             // 
             // textBox1
             // 
@@ -116,49 +107,40 @@
             this.textBox2.Size = new System.Drawing.Size(100, 22);
             this.textBox2.TabIndex = 7;
             // 
-            // textBox3
+            // checkBoxFile
             // 
-            this.textBox3.Location = new System.Drawing.Point(320, 243);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(100, 22);
-            this.textBox3.TabIndex = 8;
+            this.checkBoxFile.AutoSize = true;
+            this.checkBoxFile.Location = new System.Drawing.Point(231, 312);
+            this.checkBoxFile.Name = "checkBoxFile";
+            this.checkBoxFile.Size = new System.Drawing.Size(171, 20);
+            this.checkBoxFile.TabIndex = 9;
+            this.checkBoxFile.Text = "Зчитати дані з файлу";
+            this.checkBoxFile.UseVisualStyleBackColor = true;
             // 
-            // checkBox1
+            // buttonCalculate
             // 
-            this.checkBox1.AutoSize = true;
-            this.checkBox1.Location = new System.Drawing.Point(231, 312);
-            this.checkBox1.Name = "checkBox1";
-            this.checkBox1.Size = new System.Drawing.Size(171, 20);
-            this.checkBox1.TabIndex = 9;
-            this.checkBox1.Text = "Зчитати дані з файлу";
-            this.checkBox1.UseVisualStyleBackColor = true;
-            this.checkBox1.CheckedChanged += new System.EventHandler(this.checkBox1_CheckedChanged);
-            // 
-            // button1
-            // 
-            this.button1.Location = new System.Drawing.Point(262, 364);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(108, 23);
-            this.button1.TabIndex = 10;
-            this.button1.Text = "Обчислити";
-            this.button1.UseVisualStyleBackColor = true;
+            this.buttonCalculate.Location = new System.Drawing.Point(262, 364);
+            this.buttonCalculate.Name = "buttonCalculate";
+            this.buttonCalculate.Size = new System.Drawing.Size(108, 23);
+            this.buttonCalculate.TabIndex = 10;
+            this.buttonCalculate.Text = "Обчислити";
+            this.buttonCalculate.UseVisualStyleBackColor = true;
+            this.buttonCalculate.Click += new System.EventHandler(this.buttonCalculate_Click);
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.button1);
-            this.Controls.Add(this.checkBox1);
-            this.Controls.Add(this.textBox3);
+            this.Controls.Add(this.buttonCalculate);
+            this.Controls.Add(this.checkBoxFile);
             this.Controls.Add(this.textBox2);
             this.Controls.Add(this.textBox1);
-            this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.radioButton3);
-            this.Controls.Add(this.radioButton2);
-            this.Controls.Add(this.radioButton1);
+            this.Controls.Add(this.radioButtonCircle);
+            this.Controls.Add(this.radioButtonRectangle);
+            this.Controls.Add(this.radioButtonSquare);
             this.Name = "Form1";
             this.Text = "Form1";
             this.ResumeLayout(false);
@@ -168,17 +150,15 @@
 
         #endregion
 
-        private System.Windows.Forms.RadioButton radioButton1;
-        private System.Windows.Forms.RadioButton radioButton2;
-        private System.Windows.Forms.RadioButton radioButton3;
+        private System.Windows.Forms.RadioButton radioButtonSquare;
+        private System.Windows.Forms.RadioButton radioButtonRectangle;
+        private System.Windows.Forms.RadioButton radioButtonCircle;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label3;
         private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.CheckBox checkBox1;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.CheckBox checkBoxFile;
+        private System.Windows.Forms.Button buttonCalculate;
     }
 }
 
